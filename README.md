@@ -170,3 +170,39 @@ Contributions are welcome! Please read our contributing guidelines before submit
 ## Support
 
 For issues and feature requests, please use the GitHub issue tracker.
+
+<!-- audit-2026-12-16:start -->
+## 🔎 Состояние репозитория (аудит 16.12.2026)
+
+| Параметр | Значение |
+|---|---|
+| Статус | Рабочий проект (публичный): единый календарь в стиле Apple с двусторонней синхронизацией Google Calendar, Apple Calendar (CalDAV) и Notion, повторяющиеся события, push-уведомления, печать A3/A4, киоск-режим для Raspberry Pi |
+| Стек | TypeScript/React (87), TypeScript (55), SQL (3) |
+| Объём | 195 файлов, ~24852 строк кода |
+| CI | GitHub Actions не настроены. |
+
+### Исправлено в рамках ревью
+
+- Проверено: `pnpm install --frozen-lockfile`, `tsc --noEmit` и сборка проходят без ошибок.
+
+### Известные проблемы и рекомендации
+
+- Ansible-шаблоны (`*.j2`) для развёртывания на Raspberry Pi — проверьте, что в инвентаре нет паролей в открытом виде (в репозитории не найдены).
+- На GitHub нет тегов (topics).
+
+### Переменные окружения
+
+Переменные, которые читает код (найдены автоматически; значения — в `.env`, в репозиторий не коммитить):
+
+- **BUILT**: `BUILT_IN_FORGE_API_KEY`, `BUILT_IN_FORGE_API_URL`
+- **CALENDAR**: `CALENDAR_URL`
+- **DATABASE**: `DATABASE_URL`
+- **JWT**: `JWT_SECRET`
+- **NODE**: `NODE_ENV`
+- **OAUTH**: `OAUTH_SERVER_URL`
+- **OPENWEATHER**: `OPENWEATHER_API_KEY`
+- **OWNER**: `OWNER_OPEN_ID`
+- **PORT**: `PORT`
+- **VITE**: `VITE_APP_ID`, `VITE_FRONTEND_FORGE_API_KEY`, `VITE_FRONTEND_FORGE_API_URL`, `VITE_OAUTH_PORTAL_URL`
+
+<!-- audit-2026-12-16:end -->
